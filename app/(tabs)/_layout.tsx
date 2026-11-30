@@ -8,12 +8,13 @@ import { FloatingMic } from '@/components/FloatingMic';
 
 export default function TabLayout() {
   const { t } = useApp();
-  const { colors, isDark } = useTheme();
+  const { colors } = useTheme();
   const insets = useSafeAreaInsets();
 
   return (
     <View style={styles.root}>
       <Tabs
+        backBehavior="history"
         screenOptions={{
           headerShown: false,
           tabBarActiveTintColor: colors.primary,

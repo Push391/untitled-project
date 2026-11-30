@@ -24,6 +24,7 @@ import {
   StatCard,
 } from '@/components/ui';
 import { BarChart, DonutChart, donutColor } from '@/components/Charts';
+import { FloatingMic } from '@/components/FloatingMic';
 import { useApp } from '@/lib/store';
 import { useTheme } from '@/lib/theme';
 import {
@@ -119,6 +120,7 @@ export default function ReportsScreen() {
   const todayRevenue = sumSales(todaySales(data.sales));
 
   return (
+    <>
     <Screen>
       <FadeIn>
         <Pressable
@@ -409,6 +411,8 @@ export default function ReportsScreen() {
         </Card>
       </FadeIn>
     </Screen>
+    <FloatingMic bottom={24} />
+    </>
   );
 }
 

@@ -26,6 +26,7 @@ import {
 } from '@/components/ui';
 import { DonutChart, donutColor } from '@/components/Charts';
 import { ExpenseForm } from '@/components/forms/ExpenseForm';
+import { FloatingMic } from '@/components/FloatingMic';
 import { useApp } from '@/lib/store';
 import { useFeedback } from '@/lib/feedback';
 import { useTheme } from '@/lib/theme';
@@ -84,6 +85,7 @@ export default function ExpensesScreen() {
   };
 
   return (
+    <>
     <Screen>
       <FadeIn>
         <Pressable
@@ -313,6 +315,8 @@ export default function ExpensesScreen() {
         }}
       />
     </Screen>
+    <FloatingMic bottom={24} />
+    </>
   );
 }
 

@@ -7,7 +7,7 @@ import { useTheme } from '@/lib/theme';
 import { useVoiceAssistant } from '@/lib/voiceAssistant';
 import { useApp } from '@/lib/store';
 
-export function FloatingMic() {
+export function FloatingMic({ bottom }: { bottom?: number }) {
   const insets = useSafeAreaInsets();
   const { colors } = useTheme();
   const { openVoice } = useVoiceAssistant();
@@ -18,7 +18,7 @@ export function FloatingMic() {
       pointerEvents="box-none"
       style={[
         styles.wrap,
-        { bottom: insets.bottom + 92, right: 16 },
+        { bottom: bottom ?? insets.bottom + 92, right: 16 },
       ]}
     >
       <Pressable
